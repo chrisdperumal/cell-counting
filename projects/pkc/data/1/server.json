@@ -1,0 +1,58 @@
+{
+  "builderType": "uri",
+  "providerClassName": "qupath.lib.images.servers.bioformats.BioFormatsServerBuilder",
+  "uri": "file:/Users/chrisperumal/GitHub/cell-counting/training-images/1971-1_slide9_section05_R.ome.tif",
+  "args": [
+    "--series",
+    "0"
+  ],
+  "metadata": {
+    "name": "1971-1_slide9_section05_R.ome.tif - 20x_DAPI, FITC, TRITC_05",
+    "width": 2463,
+    "height": 2464,
+    "sizeZ": 1,
+    "sizeT": 1,
+    "channelType": "DEFAULT",
+    "isRGB": false,
+    "pixelType": "UINT16",
+    "levels": [
+      {
+        "downsample": 1.0,
+        "width": 2463,
+        "height": 2464
+      }
+    ],
+    "channels": [
+      {
+        "name": "DAPI",
+        "color": -16776961
+      },
+      {
+        "name": "FITC",
+        "color": -16711934
+      },
+      {
+        "name": "TRITC",
+        "color": -65281
+      }
+    ],
+    "pixelCalibration": {
+      "pixelWidth": {
+        "value": 0.3250092754408317,
+        "unit": "µm"
+      },
+      "pixelHeight": {
+        "value": 0.3250100938675726,
+        "unit": "µm"
+      },
+      "zSpacing": {
+        "value": 1.0,
+        "unit": "z-slice"
+      },
+      "timeUnit": "SECONDS",
+      "timepoints": []
+    },
+    "preferredTileWidth": 512,
+    "preferredTileHeight": 512
+  }
+}
